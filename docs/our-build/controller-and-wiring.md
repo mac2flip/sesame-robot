@@ -42,7 +42,7 @@ In [`firmware/sesame-firmware-main.ino`](../../firmware/sesame-firmware-main.ino
 const int servoPins[8] = {4, 5, 6, 7, 10, 11, 12, 13};
 ```
 
-Comment out the active Lolin S2 Mini `I2C_SDA 33`, `I2C_SCL 35`, and `servoPins` lines. The source currently defaults to the Lolin map, so selecting the S3 map is a required code change before flashing. In Arduino IDE choose **ESP32S3 Dev Module** and enable **USB CDC On Boot**, as described in the [upstream firmware guide](../../firmware/README.md). The guide recommends ESP32Servo 3.0.9. These settings have not yet been compiled or tested on our Waveshare board.
+The fork now has this S3 map active in both the main firmware and the motor tester. The Lolin pin definitions are commented out. Confirm these selections before flashing any later upstream updates. In Arduino IDE choose **ESP32S3 Dev Module** and enable **USB CDC On Boot**, as described in the [upstream firmware guide](../../firmware/README.md). The guide recommends ESP32Servo 3.0.9. These settings have not yet been compiled or tested on our Waveshare board.
 
 ## Bench sequence
 
