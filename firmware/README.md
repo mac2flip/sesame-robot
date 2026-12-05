@@ -1,5 +1,8 @@
 # Sesame Robot Firmware
 
+> [!IMPORTANT]
+> **This fork:** `sesame-firmware-main.ino` and `debugging-firmware/sesame-motor-tester.ino` now default to the Waveshare ESP32-S3-Zero signal map (the same GPIO mapping as Distro Board V3). The original instructions below describe all upstream board options. See [our controller and wiring plan](../docs/our-build/controller-and-wiring.md) before wiring or flashing.
+
 This document provides technical information on the firmware architecture, control logic, and hardware abstraction layers used in the Sesame Robot.
 
 > [!NOTE]
